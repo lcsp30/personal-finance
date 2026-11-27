@@ -24,7 +24,7 @@ Os diagramas de arquitetura, fluxo MVC, casos de uso e modelo de dados estão di
 1. **Clone o repositório e acesse a pasta do projeto:**
 
    ```bash
-   git clone https://github.com/seu-usuario/personal-finance.git
+   git clone https://github.com/lcsp30/personal-finance.git
    cd personal-finance
    ```
 
@@ -48,7 +48,6 @@ Os diagramas de arquitetura, fluxo MVC, casos de uso e modelo de dados estão di
 ## Comandos úteis
 
 ```bash
-npm test            # Executa os testes unitários (Repository, Service e Controller)
 npx tsc --noEmit    # Verifica a tipagem TypeScript
 npx expo lint       # Executa o linter do projeto
 ```
