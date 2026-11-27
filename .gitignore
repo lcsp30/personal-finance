@@ -1,10 +1,10 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
 # dependencies
 node_modules/
 
 # Expo
 .expo/
+.test-dist/
 dist/
 web-build/
 expo-env.d.ts
@@ -41,3 +41,14 @@ example
 # generated native folders
 /ios
 /android
+
+# Arquivos locais e auxiliares (nao enviar ao GitHub)
+projeto-final-francilene/
+avaliacao_final.md
+CONTEXT.md
+Documentacao_Personal_Finance.docx
+*.docx
+imgDoc/
+docs/
+.vscode/
+.claude/

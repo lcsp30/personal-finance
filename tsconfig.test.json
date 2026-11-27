@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node10",
+    "ignoreDeprecations": "6.0",
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": ".test-dist",
+    "rootDir": "."
+  },
+  "include": [
+    "src/models/**/*.ts",
+    "src/repositories/**/*.ts",
+    "src/services/**/*.ts",
+    "src/controllers/**/*.ts",
+    "src/utils/**/*.ts",
+    "tests/**/*.ts"
+  ]
+}
